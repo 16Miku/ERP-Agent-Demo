@@ -235,6 +235,19 @@ LLM_MAX_TOKENS=2000
 
 ---
 
+
+
+### 4.5 运行截图
+
+![alt text](../Media/Snipaste_2025-12-29_16-49-18.png)
+
+![alt text](../Media/Snipaste_2025-12-29_16-49-27.png)
+
+![alt text](../Media/Snipaste_2025-12-29_17-12-15.png)
+
+
+
+
 ## 5. API文档
 
 ### 5.1 接口列表
