@@ -1,0 +1,113 @@
+# =====================
+# 五矿ERP Agent Demo
+# Git忽略文件配置
+# =====================
+
+# =====================
+# Python / 后端
+# =====================
+
+# 字节编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# 分发/打包
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# 测试/覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 环境变量文件（包含敏感信息）
+.env
+!.env.example
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+Backend/data/
+
+# 日志文件
+*.log
+logs/
+
+# =====================
+# Node.js / 前端
+# =====================
+
+# 依赖目录
+node_modules/
+
+# 构建输出
+Frontend/dist/
+.nuxt/
+.next/
+.output/
+
+# 缓存
+.cache/
+.parcel-cache/
+.vite/
+
+# 测试
+coverage/
+
+# =====================
+# 系统文件
+# =====================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# =====================
+# 其他
+# =====================
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+
+# 压缩包
+*.zip
+*.tar.gz
+*.rar
+
+# 文档生成
+docs/_build/
